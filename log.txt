@@ -1,0 +1,14 @@
+apagado PIN_TODO
+encendido PIN_TODO
+apagado PIN_TODO
+apagado PIN9
+encendido PIN9
+apagado PIN9
+encendido PIN7
+apagado PIN7
+apagado PIN7
+encendido PIN7
+apagado PIN7
+encendido PIN7
+encendido PIN7
+apagado PIN7
